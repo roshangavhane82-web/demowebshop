@@ -1,0 +1,8 @@
+name: Demo Web Shop Test
+configFailurePolicy: skip
+tests:
+  - name: Test
+  classes:
+    - com.DemoWebShop.AppTest
+    - runner.TestRunner
+
